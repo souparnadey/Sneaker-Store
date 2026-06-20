@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link href="style.css" rel="stylesheet">
+        <title>Payment || se7en</title>
+    </head>
+    <body class="payment-bg">
+        <section class="payment-page">
+            <div class="payment-container">
+                <div class="payment-left">
+                    <a href="cart.html" class="checkout-link">
+                        <span class="arrow">‹</span> Checkout
+                    </a>
+                    <h2>Contact Details</h2>
+                    <label><b>Email ID</b></label>
+                    <input type="email" placeholder="johndoe@example.com" required>
+                    <h3 class="payment-heading">Payment Section</h3>
+                    <div class="payment-form">
+                        <div class="payment-methods">
+                            <button class="method active">Card</button>
+                            <button class="method">UPI</button>
+                            <button class="method">Bank</button>
+                        </div>
+                        <label>Card Number</label>
+                        <input type="text" placeholder="1234 5678 9012 3456" inputmode="numeric">
+                        <div class="card-row">
+                            <div>
+                                <label>Expiry</label>
+                                <input type="text" placeholder="MM/YY">
+                            </div>
+                            <div>
+                                <label>CVV</label>
+                                <input type="text" placeholder="123">
+                            </div>
+                        </div>
+                        <div class="card-row">
+                            <div>
+                                <label>Country</label>
+                                <select>
+                                    <option>India</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label>ZIP</label>
+                                <input type="text" placeholder="000000">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="payment-right">
+                    <h3>Order Summary</h3>
+                    <div class="order-card">
+                        <div class="coupon-row">
+                            <input type="text" placeholder="COUPON CODE">
+                            <button class="coupon-btn">Apply</button>
+                        </div>
+                        <div class="summary-row">
+                            <span>Subtotal</span>
+                            <span>₹1,554</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Tax</span>
+                            <span>₹100</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Shipping</span>
+                            <span>₹0</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Discount</span>
+                            <span>₹0</span>
+                        </div>
+                        <hr>
+                        <div class="summary-row total">
+                            <span>Total</span>
+                            <span>₹1,654</span>
+                        </div>
+                    </div>
+                    <a href="#"><button class="pay-btn">Pay Now ₹1,654</button></a>
+                    <div class="payment-logos">
+                        <img src="images/visa-icon.png">
+                        <img src="images/upi-icon.png">
+                        <img src="images/paypal-icon.png">
+                        <img src="images/razorpay-icon.png">
+                        <img src="images/mastercard-icon.png">
+                    </div>
+                </div>
+            </div>
+        </section>
+    </body>
+</html>
